@@ -10,9 +10,9 @@ import (
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/ancla/chrysom"
-	"github.com/xmidt-org/ancla/model"
-	"github.com/xmidt-org/ancla/schema"
+	"github.com/rdkcentral/ancla/chrysom"
+	"github.com/rdkcentral/ancla/model"
+	"github.com/rdkcentral/ancla/schema"
 )
 
 func TestProvideRegistry(t *testing.T) {

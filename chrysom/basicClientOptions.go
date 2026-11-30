@@ -9,7 +9,7 @@ import (
 	"net/http"
 	"net/url"
 
-	"github.com/xmidt-org/ancla/auth"
+	"github.com/rdkcentral/ancla/auth"
 	"go.uber.org/zap"
 )
 

@@ -6,7 +6,7 @@ package chrysom
 import (
 	"context"
 
-	"github.com/xmidt-org/ancla/model"
+	"github.com/rdkcentral/ancla/model"
 )
 
 type Items []model.Item

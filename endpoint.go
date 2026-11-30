@@ -6,7 +6,7 @@ package ancla
 import (
 	"context"
 
-	"github.com/xmidt-org/ancla/schema"
+	"github.com/rdkcentral/ancla/schema"
 )
 
 // endpoint is the business-logic step of a handler.  It receives the decoded

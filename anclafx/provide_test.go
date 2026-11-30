@@ -6,9 +6,9 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/ancla"
-	"github.com/xmidt-org/ancla/anclafx"
-	"github.com/xmidt-org/ancla/chrysom"
+	"github.com/rdkcentral/ancla"
+	"github.com/rdkcentral/ancla/anclafx"
+	"github.com/rdkcentral/ancla/chrysom"
 	"github.com/xmidt-org/touchstone"
 	"go.uber.org/fx"
 	"go.uber.org/fx/fxtest"

@@ -3,8 +3,8 @@
 package anclafx
 
 import (
-	"github.com/xmidt-org/ancla"
-	"github.com/xmidt-org/ancla/chrysom"
+	"github.com/rdkcentral/ancla"
+	"github.com/rdkcentral/ancla/chrysom"
 	"go.uber.org/fx"
 )
 

@@ -5,7 +5,7 @@ package ancla
 
 import (
 	"github.com/prometheus/client_golang/prometheus"
-	"github.com/xmidt-org/ancla/schema"
+	"github.com/rdkcentral/ancla/schema"
 )
 
 // Watch is the interface for listening for wrpEventStream subcription updates.

@@ -12,8 +12,8 @@ import (
 	"io"
 	"net/http"
 
-	"github.com/xmidt-org/ancla/auth"
-	"github.com/xmidt-org/ancla/model"
+	"github.com/rdkcentral/ancla/auth"
+	"github.com/rdkcentral/ancla/model"
 	"go.uber.org/zap"
 )
 

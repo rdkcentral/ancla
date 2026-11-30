@@ -10,8 +10,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/xmidt-org/ancla/chrysom"
-	"github.com/xmidt-org/ancla/schema"
+	"github.com/rdkcentral/ancla/chrysom"
+	"github.com/rdkcentral/ancla/schema"
 	"github.com/xmidt-org/httpaux/erraux"
 )
 

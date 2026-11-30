@@ -16,8 +16,8 @@ import (
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/ancla/auth"
-	"github.com/xmidt-org/ancla/schema"
+	"github.com/rdkcentral/ancla/auth"
+	"github.com/rdkcentral/ancla/schema"
 	webhook "github.com/xmidt-org/webhook-schema"
 	"go.uber.org/zap"
 )
