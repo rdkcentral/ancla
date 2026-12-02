@@ -1,4 +1,4 @@
-module github.com/xmidt-org/ancla
+module github.com/rdkcentral/ancla
 
 go 1.27.1
 

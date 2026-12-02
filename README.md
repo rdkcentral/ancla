@@ -5,11 +5,15 @@ subscriptions that tell caduceus where to deliver events.  It stores them in
 [Argus](https://github.com/xmidt-org/argus), accepts and validates new ones
 over HTTP, and hands the current list to anything that wants to follow it.
 
-[![Build Status](https://github.com/xmidt-org/ancla/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/ancla/actions/workflows/ci.yml)
-[![codecov.io](http://codecov.io/github/xmidt-org/ancla/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/ancla?branch=main)
-[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/ancla/blob/main/LICENSE)
-[![GitHub Release](https://img.shields.io/github/release/xmidt-org/ancla.svg)](https://github.com/xmidt-org/ancla/releases)
-[![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/ancla)](https://pkg.go.dev/github.com/xmidt-org/ancla)
+[![Build Status](https://github.com/rdkcentral/ancla/actions/workflows/ci.yml/badge.svg)](https://github.com/rdkcentral/ancla/actions/workflows/ci.yml)
+[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/rdkcentral/ancla/blob/main/LICENSE)
+[![GitHub Release](https://img.shields.io/github/release/rdkcentral/ancla.svg)](https://github.com/rdkcentral/ancla/releases)
+[![GoDoc](https://pkg.go.dev/badge/github.com/rdkcentral/ancla)](https://pkg.go.dev/github.com/rdkcentral/ancla)
+
+> [!NOTE]
+> This repository moved from [xmidt-org/ancla](https://github.com/xmidt-org/ancla).
+> The Go module path is now `github.com/rdkcentral/ancla`. To migrate, change
+> imports of `github.com/xmidt-org/ancla` to `github.com/rdkcentral/ancla`.
 
 
 ## Where it fits
@@ -126,7 +130,7 @@ affects v1; a v2 registration has one layout.
 
 ## Maintenance Instructions
 
-This repository uses `shared-go` for it's workflows.  [Here is documentation](https://github.com/xmidt-org/shared-go/#maintaining-a-repository-using-shared-go)
+This repository uses `shared-go` for it's workflows.  [Here is documentation](https://github.com/rdkcentral/shared-go/#maintaining-a-repository-using-shared-go)
 for how to best maintain this repository.
 
 ## Code of Conduct

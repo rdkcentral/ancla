@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/xmidt-org/ancla/schema"
+	"github.com/rdkcentral/ancla/schema"
 	webhook "github.com/xmidt-org/webhook-schema"
 )
 

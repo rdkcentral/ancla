@@ -7,7 +7,7 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/ancla/schema"
+	"github.com/rdkcentral/ancla/schema"
 )
 
 func TestWRPEventStreamListSizeWatch(t *testing.T) {

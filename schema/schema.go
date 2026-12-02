@@ -12,7 +12,7 @@ import (
 	"time"
 
 	// nolint:typecheck
-	"github.com/xmidt-org/ancla/model"
+	"github.com/rdkcentral/ancla/model"
 	webhook "github.com/xmidt-org/webhook-schema"
 )
 
