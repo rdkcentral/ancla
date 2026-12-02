@@ -5,10 +5,10 @@ package anclafx_test
 import (
 	"testing"
 
-	"github.com/stretchr/testify/require"
 	"github.com/rdkcentral/ancla"
 	"github.com/rdkcentral/ancla/anclafx"
 	"github.com/rdkcentral/ancla/chrysom"
+	"github.com/stretchr/testify/require"
 	"github.com/xmidt-org/touchstone"
 	"go.uber.org/fx"
 	"go.uber.org/fx/fxtest"

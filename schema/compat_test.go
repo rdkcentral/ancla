@@ -9,9 +9,9 @@ import (
 	"testing"
 	"time"
 
+	"github.com/rdkcentral/ancla/model"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/rdkcentral/ancla/model"
 	webhook "github.com/xmidt-org/webhook-schema"
 )
 

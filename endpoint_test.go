@@ -8,8 +8,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/stretchr/testify/assert"
 	"github.com/rdkcentral/ancla/schema"
+	"github.com/stretchr/testify/assert"
 )
 
 func TestNewAddWRPEventStreamEndpoint(t *testing.T) {
