@@ -10,12 +10,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/stretchr/testify/assert"
-	"github.com/stretchr/testify/mock"
-	"github.com/stretchr/testify/require"
 	"github.com/rdkcentral/ancla/chrysom"
 	"github.com/rdkcentral/ancla/model"
 	"github.com/rdkcentral/ancla/schema"
+	"github.com/stretchr/testify/assert"
+	"github.com/stretchr/testify/mock"
+	"github.com/stretchr/testify/require"
 	webhook "github.com/xmidt-org/webhook-schema"
 )
 

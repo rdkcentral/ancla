@@ -15,10 +15,10 @@ import (
 	"testing"
 
 	"github.com/aws/aws-sdk-go/aws" // nolint:staticcheck
-	"github.com/stretchr/testify/assert"
-	"github.com/stretchr/testify/require"
 	"github.com/rdkcentral/ancla/auth"
 	"github.com/rdkcentral/ancla/model"
+	"github.com/stretchr/testify/assert"
+	"github.com/stretchr/testify/require"
 	"go.uber.org/zap"
 )
 
