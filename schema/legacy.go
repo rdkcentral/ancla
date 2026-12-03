@@ -11,7 +11,7 @@ import (
 	"strconv"
 	"time"
 
-	webhook "github.com/xmidt-org/webhook-schema"
+	webhook "github.com/rdkcentral/webhook-schema"
 )
 
 // A v1 registration is stored in the layout ancla v0.3.12 used ("Webhook"),

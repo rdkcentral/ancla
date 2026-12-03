@@ -8,7 +8,7 @@ import (
 	"errors"
 
 	"github.com/prometheus/client_golang/prometheus"
-	"github.com/xmidt-org/touchstone"
+	"github.com/rdkcentral/touchstone"
 	"go.uber.org/fx"
 )
 

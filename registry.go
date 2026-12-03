@@ -12,7 +12,7 @@ import (
 
 	"github.com/rdkcentral/ancla/chrysom"
 	"github.com/rdkcentral/ancla/schema"
-	"github.com/xmidt-org/httpaux/erraux"
+	"github.com/rdkcentral/httpaux/erraux"
 )
 
 const errFmt = "%w: %v"

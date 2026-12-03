@@ -6,11 +6,11 @@ require (
 	github.com/aws/aws-sdk-go v1.55.8
 	github.com/prometheus/client_golang v1.25.0
 	github.com/prometheus/client_model v0.6.3
+	github.com/rdkcentral/httpaux v0.4.8
+	github.com/rdkcentral/touchstone v0.1.10
+	github.com/rdkcentral/webhook-schema v0.2.10
 	github.com/stretchr/testify v1.12.1
-	github.com/xmidt-org/httpaux v0.4.6
-	github.com/xmidt-org/touchstone v0.1.9
 	github.com/xmidt-org/urlegit v0.1.32
-	github.com/xmidt-org/webhook-schema v0.2.7
 	go.uber.org/fx v1.24.0
 	go.uber.org/multierr v1.11.0
 	go.uber.org/zap v1.28.0
@@ -20,7 +20,8 @@ require (
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 // indirect
-	github.com/prometheus/common v0.72.1 // indirect
+	github.com/pandatix/go-abnf v0.5.5 // indirect
+	github.com/prometheus/common v0.74.0 // indirect
 	github.com/prometheus/procfs v0.23.0 // indirect
 	github.com/stretchr/objx v0.5.3 // indirect
 	go.uber.org/dig v1.19.0 // indirect

@@ -7,8 +7,8 @@ import (
 	"errors"
 	"time"
 
+	webhook "github.com/rdkcentral/webhook-schema"
 	"github.com/xmidt-org/urlegit"
-	webhook "github.com/xmidt-org/webhook-schema"
 	"go.uber.org/multierr"
 )
 

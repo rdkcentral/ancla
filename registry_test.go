@@ -13,10 +13,10 @@ import (
 	"github.com/rdkcentral/ancla/chrysom"
 	"github.com/rdkcentral/ancla/model"
 	"github.com/rdkcentral/ancla/schema"
+	webhook "github.com/rdkcentral/webhook-schema"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
-	webhook "github.com/xmidt-org/webhook-schema"
 )
 
 func TestAdd(t *testing.T) {

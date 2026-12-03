@@ -10,7 +10,7 @@ import (
 
 	"github.com/rdkcentral/ancla/auth"
 	"github.com/rdkcentral/ancla/schema"
-	webhook "github.com/xmidt-org/webhook-schema"
+	webhook "github.com/rdkcentral/webhook-schema"
 	"go.uber.org/zap"
 )
 

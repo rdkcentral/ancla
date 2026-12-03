@@ -13,8 +13,8 @@ import (
 	dto "github.com/prometheus/client_model/go"
 	"github.com/rdkcentral/ancla/chrysom"
 	"github.com/rdkcentral/ancla/model"
+	"github.com/rdkcentral/webhook-schema"
 	"github.com/stretchr/testify/mock"
-	"github.com/xmidt-org/webhook-schema"
 )
 
 var (

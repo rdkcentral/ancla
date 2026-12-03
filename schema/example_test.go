@@ -9,7 +9,7 @@ import (
 	"time"
 
 	"github.com/rdkcentral/ancla/schema"
-	webhook "github.com/xmidt-org/webhook-schema"
+	webhook "github.com/rdkcentral/webhook-schema"
 )
 
 // Example_outputForms shows the three layouts ancla can store a registration

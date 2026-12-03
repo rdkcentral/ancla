@@ -11,9 +11,9 @@ import (
 
 	"github.com/rdkcentral/ancla/chrysom"
 	"github.com/rdkcentral/ancla/model"
+	"github.com/rdkcentral/webhook-schema"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/webhook-schema"
 )
 
 const (
