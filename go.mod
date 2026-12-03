@@ -6,11 +6,11 @@ require (
 	github.com/aws/aws-sdk-go v1.55.8
 	github.com/prometheus/client_golang v1.25.0
 	github.com/prometheus/client_model v0.6.3
-	github.com/rdkcentral/httpaux v0.4.8
-	github.com/rdkcentral/touchstone v0.1.10
-	github.com/rdkcentral/webhook-schema v0.2.10
+	github.com/rdkcentral/httpaux v0.4.9
+	github.com/rdkcentral/touchstone v0.1.11
+	github.com/rdkcentral/urlegit v0.1.35
+	github.com/rdkcentral/webhook-schema v0.2.11
 	github.com/stretchr/testify v1.12.1
-	github.com/xmidt-org/urlegit v0.1.32
 	go.uber.org/fx v1.24.0
 	go.uber.org/multierr v1.11.0
 	go.uber.org/zap v1.28.0

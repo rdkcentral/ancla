@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
+	"github.com/rdkcentral/urlegit"
 	"github.com/stretchr/testify/assert"
-	"github.com/xmidt-org/urlegit"
 )
 
 var (
