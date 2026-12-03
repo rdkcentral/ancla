@@ -14,8 +14,8 @@ import (
 
 	"github.com/rdkcentral/ancla/auth"
 	"github.com/rdkcentral/ancla/schema"
-	"github.com/xmidt-org/httpaux/erraux"
-	webhook "github.com/xmidt-org/webhook-schema"
+	"github.com/rdkcentral/httpaux/erraux"
+	webhook "github.com/rdkcentral/webhook-schema"
 	"go.uber.org/zap"
 )
 

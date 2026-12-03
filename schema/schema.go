@@ -13,7 +13,7 @@ import (
 
 	// nolint:typecheck
 	"github.com/rdkcentral/ancla/model"
-	webhook "github.com/xmidt-org/webhook-schema"
+	webhook "github.com/rdkcentral/webhook-schema"
 )
 
 const (

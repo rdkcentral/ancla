@@ -10,9 +10,9 @@ import (
 	"time"
 
 	"github.com/rdkcentral/ancla/model"
+	webhook "github.com/rdkcentral/webhook-schema"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	webhook "github.com/xmidt-org/webhook-schema"
 )
 
 // v0.3.12 is the last release that used the legacy layout.  The decoder below
