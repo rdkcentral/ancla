@@ -7,7 +7,7 @@ require (
 	github.com/prometheus/client_golang v1.25.0
 	github.com/prometheus/client_model v0.6.3
 	github.com/rdkcentral/httpaux v0.4.9
-	github.com/rdkcentral/touchstone v0.1.11
+	github.com/rdkcentral/touchstone v0.1.12
 	github.com/rdkcentral/urlegit v0.1.35
 	github.com/rdkcentral/webhook-schema v0.2.11
 	github.com/stretchr/testify v1.12.1
