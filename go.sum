@@ -24,8 +24,8 @@ github.com/prometheus/procfs v0.23.0 h1:ad+S6FTkzwaMgacKLM5h6bNKExS+DMH0YiUwXItH
 github.com/prometheus/procfs v0.23.0/go.mod h1:3AVXO0FqLafyYFU/V/IQRZlC8Rgqz8Dm/x6pKLK+RIk=
 github.com/rdkcentral/httpaux v0.4.9 h1:bpqqqmzARZtRLEpiB5sybQOmH8AHQMuFILHO8rwPa3k=
 github.com/rdkcentral/httpaux v0.4.9/go.mod h1:2SeqsLeAxKw8BhUEjNo9N/kMuWIcbZRsApznnF0sDgE=
-github.com/rdkcentral/touchstone v0.1.11 h1:oyt6pDrBW5C+92JLWXWkoLYVy8Z1lY2w8BafG92EToY=
-github.com/rdkcentral/touchstone v0.1.11/go.mod h1:tKNAXOqGnu7IzfV9wgstgj2jpcBsScIyySzyfsJ9xw8=
+github.com/rdkcentral/touchstone v0.1.12 h1:4rfDLeeQSw2mNddN1nHkpDdaWa6WD4FqDGw2m5vmscc=
+github.com/rdkcentral/touchstone v0.1.12/go.mod h1:oVDBdBCfK5EPm3FtNE6BN443qeOcKGfsctokMt9dJ8o=
 github.com/rdkcentral/urlegit v0.1.35 h1:mpAVvzeQs6eEFxBkfPhnZJRotlPhA/puZZjxIgvMy5o=
 github.com/rdkcentral/urlegit v0.1.35/go.mod h1:lMFALFJODrG95cx3PwCf+Gl/BCMWYGUQUy7aRp8kD5M=
 github.com/rdkcentral/webhook-schema v0.2.11 h1:O0NC2+3l/ZGRkieitFEAHVFyuJym3gC4inES8zuuWXA=
