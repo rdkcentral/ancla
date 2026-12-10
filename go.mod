@@ -9,7 +9,7 @@ require (
 	github.com/rdkcentral/httpaux v0.4.9
 	github.com/rdkcentral/touchstone v0.1.12
 	github.com/rdkcentral/urlegit v0.1.35
-	github.com/rdkcentral/webhook-schema v0.2.11
+	github.com/rdkcentral/webhook-schema v0.2.12
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/fx v1.24.0
 	go.uber.org/multierr v1.11.0
