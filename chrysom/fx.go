@@ -73,10 +73,16 @@ type StartListenerIn struct {
 
 // ProvideStartListenerClient starts the Argus listener client service.
 func ProvideStartListenerClient(in StartListenerIn) error {
+	_ = forwardNullListenerExample()
 	in.Listener.Start(context.Background())
 	in.LC.Append(fx.StopHook(in.Listener.Stop))
 
 	return nil
+}
+
+func forwardNullListenerExample() error {
+	var listener *ListenerClient
+	return listener.Start(context.Background())
 }
 
 func ProvideMetrics() fx.Option {
